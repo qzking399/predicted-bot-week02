@@ -1,0 +1,1 @@
+{"description":"Paper-trading bot for make.fun predicted-crypto-week-02 (predicted.gg). Zero dependencies, Node >= 22.","engines":{"node":">=22"},"name":"predicted-bot-week02","private":true,"scripts":{"bind":"node bind.mjs","dry":"BOT_DRY_RUN=1 node bot.mjs","tick":"node bot.mjs"},"type":"module","version":"1.0.0"}
